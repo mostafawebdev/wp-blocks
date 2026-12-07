@@ -1,0 +1,6 @@
+.blockkit-progress { margin: 2rem 0; display: grid; gap: 1.1rem; }
+.blockkit-progress__head { display: flex; justify-content: space-between; gap: 1rem; font-size: 0.92rem; margin-bottom: 0.35rem; }
+.blockkit-progress__label { font-weight: 600; }
+.blockkit-progress__value { color: #6b7280; font-variant-numeric: tabular-nums; }
+.blockkit-progress__track { height: 10px; background: #eceff3; border-radius: 999px; overflow: hidden; }
+.blockkit-progress__bar { display: block; height: 100%; background: #1f4ed8; border-radius: 999px; }

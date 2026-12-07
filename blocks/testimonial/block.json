@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "blockkit/testimonial",
+	"title": "Testimonial",
+	"category": "blockkit",
+	"icon": "format-quote",
+	"description": "A quote with an author, a role and an optional star rating.",
+	"keywords": [ "quote", "testimonial", "review", "rating" ],
+	"textdomain": "blockkit",
+	"attributes": {
+		"quote": { "type": "string", "default": "" },
+		"author": { "type": "string", "default": "" },
+		"role": { "type": "string", "default": "" },
+		"rating": { "type": "number", "default": 5 }
+	},
+	"supports": { "html": false, "align": [ "wide" ] },
+	"editorScript": "file:./editor.js",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

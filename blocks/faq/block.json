@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "blockkit/faq",
+	"title": "FAQ",
+	"category": "blockkit",
+	"icon": "editor-help",
+	"description": "Questions and answers as native disclosure widgets, with optional FAQPage structured data.",
+	"keywords": [ "faq", "questions", "accordion", "schema" ],
+	"textdomain": "blockkit",
+	"attributes": {
+		"items": { "type": "array", "default": [], "items": { "type": "object" } },
+		"withSchema": { "type": "boolean", "default": true }
+	},
+	"supports": { "html": false, "align": [ "wide" ] },
+	"editorScript": "file:./editor.js",
+	"editorStyle": "file:./editor.css",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}

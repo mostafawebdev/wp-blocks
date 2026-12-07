@@ -1,0 +1,26 @@
+.blockkit-stats { margin: 2rem 0; }
+.blockkit-stats__list {
+	display: grid;
+	gap: 1px;
+	margin: 0;
+	background: #e4e7ec;
+	border: 1px solid #e4e7ec;
+	border-radius: 12px;
+	overflow: hidden;
+}
+.blockkit-stats--cols-2 .blockkit-stats__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.blockkit-stats--cols-3 .blockkit-stats__list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.blockkit-stats--cols-4 .blockkit-stats__list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.blockkit-stats__item { background: #fff; padding: 1.2rem 1.3rem; }
+.blockkit-stats__label {
+	margin: 0 0 0.3rem;
+	font-size: 0.78rem;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: #6b7280;
+}
+.blockkit-stats__value { margin: 0; font-size: 1.9rem; font-weight: 680; letter-spacing: -0.02em; }
+@media (max-width: 640px) {
+	.blockkit-stats--cols-3 .blockkit-stats__list,
+	.blockkit-stats--cols-4 .blockkit-stats__list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

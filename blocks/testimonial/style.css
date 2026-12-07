@@ -1,0 +1,22 @@
+.blockkit-testimonial {
+	margin: 2rem 0;
+	padding: 1.4rem 1.5rem;
+	border-radius: 12px;
+	border: 1px solid #e4e7ec;
+	background: #fff;
+}
+.blockkit-testimonial__rating { display: flex; gap: 0.15rem; margin-bottom: 0.6rem; }
+.blockkit-testimonial__star { color: #d5d9e0; font-size: 1rem; line-height: 1; }
+.blockkit-testimonial__star.is-filled { color: #e0a12a; }
+.blockkit-testimonial__quote {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 1.08rem;
+	line-height: 1.6;
+}
+.blockkit-testimonial__quote::before { content: '\201C'; }
+.blockkit-testimonial__quote::after { content: '\201D'; }
+.blockkit-testimonial__byline { margin-top: 0.9rem; display: flex; gap: 0.5rem; align-items: baseline; font-size: 0.9rem; }
+.blockkit-testimonial__author { font-weight: 650; }
+.blockkit-testimonial__role { color: #6b7280; }

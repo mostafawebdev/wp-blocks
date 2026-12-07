@@ -1,0 +1,2 @@
+.blockkit-stats__list--editor { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.blockkit-stats__item--editor { border: 1px dashed #cfd5dd; border-radius: 8px; padding: 0.75rem; }

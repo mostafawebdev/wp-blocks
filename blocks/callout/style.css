@@ -1,0 +1,26 @@
+.blockkit-callout {
+	display: flex;
+	gap: 0.9rem;
+	padding: 1rem 1.1rem;
+	border-radius: 10px;
+	border: 1px solid #d7dce3;
+	border-left: 4px solid #1f4ed8;
+	background: #f6f8fb;
+	margin: 1.5rem 0;
+}
+.blockkit-callout__badge {
+	padding-top: 0.2rem;
+	font-size: 0.7rem;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: #1f4ed8;
+	white-space: nowrap;
+}
+.blockkit-callout__heading { margin: 0 0 0.3rem; font-weight: 650; }
+.blockkit-callout__body > :first-child { margin-top: 0; }
+.blockkit-callout__body > :last-child { margin-bottom: 0; }
+.blockkit-callout--success { background: #f1faf5; border-color: #c7e8d6; border-left-color: #0f7b52; }
+.blockkit-callout--success .blockkit-callout__badge { color: #0f7b52; }
+.blockkit-callout--warning { background: #fdf8ec; border-color: #f0e0b8; border-left-color: #96620b; }
+.blockkit-callout--warning .blockkit-callout__badge { color: #96620b; }

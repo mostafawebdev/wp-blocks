@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "blockkit/callout",
+	"title": "Callout",
+	"category": "blockkit",
+	"icon": "info-outline",
+	"description": "A short note with a tone: information, success or warning.",
+	"keywords": [ "note", "notice", "callout", "alert" ],
+	"textdomain": "blockkit",
+	"attributes": {
+		"tone": { "type": "string", "default": "info" },
+		"heading": { "type": "string", "default": "" },
+		"body": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "file:./editor.js",
+	"style": "file:./style.css",
+	"render": "file:./render.php"
+}
